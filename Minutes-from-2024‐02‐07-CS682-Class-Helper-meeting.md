@@ -137,3 +137,90 @@ Also is there a place artifacts like this can be placed/preserved?
 John Rouillard
 ===========================================================================
 My employers don't acknowledge my existence much less my opinions.
+
+## Follow up from Malav
+Hello John;
+
+There is nothing left out in minute notes.
+
+We had a conversation last night and each of us chose the following spike
+
+  - Nikunj - spike: web component (as described above)
+
+  - Bharath - spike: REST (as described above)
+
+  - Malav - spike: popup window (as described above)
+
+Each of us will work on this issue for the next 2 days and explore the documentation then have
+prepared a demo, On Monday we will review this between us (making necessary changes) and 
+plan deliverables for the next two weeks and update them in Kanban to review in the next meeting.
+
+I have scheduled a Microsoft Teams meeting as we had Issues with Zoom.
+
+https://teams.microsoft.com/l/meetup-join/19%3ameeting_NGUyNjA2NzYtYjkxMy00Yjc5LWEwYTQtMzQ3NWI4MDU3ZjUx%40thread.v2/0?context=%7b%22Tid%22%3a%22b9718871-1ee9-4425-953c-1ace1373eb38%22%2c%22Oid%22%3a%22a31f175e-e173-4e25-8318-855a409f92fb%22%7d
+
+We will get to you in case we have any questions or queries.
+
+Next meeting minute notes will be taken by Bharath B)
+
+Best Regards,
+Malav Patel
+
+## Follow up from John
+
+Hi Malav:
+
+In message
+<BL0PR01MB51864DDD4A723C911F8239EAC6442@BL0PR01MB5186.prod.exchangel
+abs.com>, MalavPrashantbhai Patel 21 writes:
+
+>We had a conversation last night and each of us chose the following spike
+>
+>  - Nikunj - spike: web component (as described above)
+
+I think there are some resources listed on the project page that you can use.
+
+>  - Bharath - spike: REST (as described above)
+
+The Roundup REST documentation:
+
+  https://nam10.safelinks.protection.outlook.com/?url=https%3A%2F%2Froundup-tracker.org%2Fdocs%2Frest.html&data=05%7C02%7CM.Patel021%40umb.edu%7Cd2d101e0eea04416d33908dc28dbc342%7Cb97188711ee94425953c1ace1373eb38%7C0%7C0%7C638430171582073165%7CUnknown%7CTWFpbGZsb3d8eyJWIjoiMC4wLjAwMDAiLCJQIjoiV2luMzIiLCJBTiI6Ik1haWwiLCJXVCI6Mn0%3D%7C0%7C%7C%7C&sdata=sVK81j0J79Bxna3EGaPsgV1JEW80hnCZToFdpfTSLFk%3D&reserved=0
+
+should get you started.
+
+>  - Malav - spike: popup window (as described above)
+
+   https://nam10.safelinks.protection.outlook.com/?url=https%3A%2F%2Fstackoverflow.com%2Fquestions%2F17682025%2Fbetter-way-to-pass-many-form-input-values-from-child-to-parent-window&data=05%7C02%7CM.Patel021%40umb.edu%7Cd2d101e0eea04416d33908dc28dbc342%7Cb97188711ee94425953c1ace1373eb38%7C0%7C0%7C638430171582083372%7CUnknown%7CTWFpbGZsb3d8eyJWIjoiMC4wLjAwMDAiLCJQIjoiV2luMzIiLCJBTiI6Ik1haWwiLCJXVCI6Mn0%3D%7C0%7C%7C%7C&sdata=pFZsh1EHL78J1CG7mltmH8SVPwIF12n9PFjFTDqjOnU%3D&reserved=0
+
+and
+
+   https://nam10.safelinks.protection.outlook.com/?url=https%3A%2F%2Fashokaon.tech%2Fblog%2Faccess-parent-window-from-child-window-or-access-child-window-from-parent-window-using-javascript%2F&data=05%7C02%7CM.Patel021%40umb.edu%7Cd2d101e0eea04416d33908dc28dbc342%7Cb97188711ee94425953c1ace1373eb38%7C0%7C0%7C638430171582089567%7CUnknown%7CTWFpbGZsb3d8eyJWIjoiMC4wLjAwMDAiLCJQIjoiV2luMzIiLCJBTiI6Ik1haWwiLCJXVCI6Mn0%3D%7C0%7C%7C%7C&sdata=MlMKF5L4Hft6ZvdKcTGVPBZgggX9MhmRsHqeiW10oNA%3D&reserved=0
+
+might provide some background. MDN is a little sparse on how to
+actually work with window.opener or window.open. Hopefully the
+problems with firefox from one of the 14 year old articles has been
+fixed in the meantime 8-).
+
+>Each of us will work on this issue for the next 2 days and explore
+>the documentation then have prepared a demo, On Monday we will review
+>this between us (making necessary changes) and plan deliverables for
+>the next two weeks and update them in Kanban to review in the next
+>meeting.
+
+Sounds good. What's the link for your github origanization?
+
+>I have scheduled a Microsoft Teams meeting as we had Issues with Zoom.
+
+Cool.
+
+>We will get to you in case we have any questions or queries.
+
+Fine. Also you can (and should) bounce questions off each other
+if I am unavailable.
+
+>Next meeting minute notes will be taken by Bharath B)
+
++1 8-).
+
+Have a great weekend guys.
+
