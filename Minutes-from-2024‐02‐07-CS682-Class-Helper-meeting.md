@@ -133,8 +133,6 @@ Guys, did I leave anything out?
 Also is there a place artifacts like this can be placed/preserved?
 
 John Rouillard
-===========================================================================
-My employers don't acknowledge my existence much less my opinions.
 
 ## Follow up from Malav
 Hello John;
