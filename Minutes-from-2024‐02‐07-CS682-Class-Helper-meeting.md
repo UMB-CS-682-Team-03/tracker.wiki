@@ -1,4 +1,4 @@
-Minutes from 2024-02-07 CS682 Class Helper meeting
+## Minutes from 2024-02-07 CS682 Class Helper meeting
 John P. Rouillard <rouilj@cs.umb.edu>
 Wed 07/02/2024 16:20
 ​BharathPrakashReddy Kanama <B.Kanama001@umb.edu>;​Nikunj Thakkar <Nikunj.Thakkar001@umb.edu>;​MalavPrashantbhai Patel 21 <M.Patel021@umb.edu>​
@@ -132,8 +132,6 @@ Guys, did I leave anything out?
 
 Also is there a place artifacts like this can be placed/preserved?
 
---
-                                -- rouilj
 John Rouillard
 ===========================================================================
 My employers don't acknowledge my existence much less my opinions.
